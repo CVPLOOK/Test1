@@ -8,8 +8,8 @@
     <Grid>
         <!-- Background Image -->
         <Image Source="{x:Static constants:Constants.MainBackgroundImage}" Aspect="AspectFill" Opacity="0.9"  />
-        
-            <!-- Foreground Content -->
+
+        <!-- Foreground Content -->
         <VerticalStackLayout Spacing="10" WidthRequest="250" Margin="0,70,0,0" HorizontalOptions="Center" >
             <Frame Padding="0" HeightRequest="45" HasShadow="True" BackgroundColor="Transparent" BorderColor="White" CornerRadius="15" HorizontalOptions="FillAndExpand">
                 <handlers:BorderlessEntry x:Name="EmailEntry" Placeholder="EMAIL" PlaceholderColor="White" Margin="20,0,0,0" VerticalOptions="Center" />

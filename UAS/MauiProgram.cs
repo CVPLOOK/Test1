@@ -1,6 +1,6 @@
 ﻿using CommunityToolkit.Maui;
 using Microsoft.Extensions.Logging;
-using UAS.ViewModels;
+using UAS.ViewModel;
 
 namespace UAS
 {
@@ -22,13 +22,18 @@ namespace UAS
             builder.Services.AddSingleton<HomePage>();
             builder.Services.AddTransient<SignUpPage>();
             builder.Services.AddSingleton<TermsAndConditionsPage>();
-
             //ViewModels
             builder.Services.AddSingleton<LoginViewModel>();
 
+            
 #if DEBUG
     		builder.Logging.AddDebug();
 #endif
+            
+            builder.Services.AddSingleton<HistoryPageViewModel>();
+            builder.Services.AddSingleton<HistoryPage>();
+            builder.Services.AddTransient<EditHistoryItemViewModel>();
+            builder.Services.AddTransient<EditHistoryItemPage>();
 
             return builder.Build();
         }
